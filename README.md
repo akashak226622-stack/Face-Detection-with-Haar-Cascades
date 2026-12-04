@@ -59,9 +59,6 @@ iv) Perform face detection with label in real-time video from webcam.
 ## Program
 
 ```
-# Name : Ramya.P
-# Reg no : 212223240137
-
 import cv2
 import matplotlib.pyplot as plt
 %matplotlib inline
