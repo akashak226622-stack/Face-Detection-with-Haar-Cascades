@@ -1,6 +1,6 @@
 # Face Detection using Haar Cascades with OpenCV and Matplotlib
-# Name : Aman Nair
-# Reg no : 212225240008
+# Name : AKASH A
+# Reg no : 212225240006
 
 ## Aim
 
